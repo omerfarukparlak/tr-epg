@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<channels>
+  <channel site="tvplus.com.tr" site_id="32" lang="tr" xmltv_id="24TV.tr@SD">24</channel>
+  <channel site="tvplus.com.tr" site_id="86" lang="tr" xmltv_id="360.tr@SD">360</channel>
+  <channel site="tvplus.com.tr" site_id="2" lang="tr" xmltv_id="A2TV.tr@SD">A2</channel>
+  <channel site="tvplus.com.tr" site_id="160" lang="tr" xmltv_id="AHaber.tr@SD">A HABER</channel>
+  <channel site="tvplus.com.tr" site_id="4466" lang="tr" xmltv_id="ASTV.tr@SD">AS TV</channel>
+  <channel site="tvplus.com.tr" site_id="3" lang="tr" xmltv_id="ASpor.tr@SD">A SPOR</channel>
+  <channel site="tvplus.com.tr" site_id="124" lang="tr" xmltv_id="ATV.tr@SD">ATV</channel>
+  <channel site="tvplus.com.tr" site_id="47" lang="tr" xmltv_id="BenguturkTV.tr@SD">BENGÜTÜRK</channel>
+  <channel site="tvplus.com.tr" site_id="135" lang="tr" xmltv_id="BeyazTV.tr@SD">BEYAZ TV</channel>
+  <channel site="tvplus.com.tr" site_id="96" lang="tr" xmltv_id="BloombergHT.tr@SD">BLOOMBERG HT</channel>
+  <channel site="turksatkablo.com.tr" site_id="2003" lang="tr" xmltv_id="CNBCe.tr@SD">CNBC-e</channel>
+  <channel site="tvplus.com.tr" site_id="158" lang="tr" xmltv_id="CNNTurk.tr@SD">CNN TÜRK</channel>
+  <channel site="tvplus.com.tr" site_id="2279" lang="tr" xmltv_id="CiftciTV.tr@SD">ÇİFTÇİ TV</channel>
+  <channel site="tvplus.com.tr" site_id="175" lang="tr" xmltv_id="DiyanetTV.tr@SD">DİYANET TV</channel>
+  <channel site="tvplus.com.tr" site_id="153" lang="tr" xmltv_id="DreamTurk.tr@SD">DREAM TÜRK</channel>
+  <channel site="tvplus.com.tr" site_id="100" lang="tr" xmltv_id="Ekoturk.tr@SD">EKOTÜRK</channel>
+  <channel site="dsmart.com.tr" site_id="59dcbfdccfef0b4d80a4974a" lang="tr" xmltv_id="EuroD.tr@SD">Euro D</channel>
+  <channel site="tvplus.com.tr" site_id="2979" lang="tr" xmltv_id="FlashHaberTV.tr@SD">FLASH HABER</channel>
+  <channel site="tvplus.com.tr" site_id="4461" lang="tr" xmltv_id="GZT.tr@SD">GZT TV</channel>
+  <channel site="tvplus.com.tr" site_id="4396" lang="tr" xmltv_id="HTSporTV.tr@SD">HT SPOR</channel>
+  <channel site="tvplus.com.tr" site_id="5" lang="tr" xmltv_id="HaberGlobal.tr@SD">HABER GLOBAL</channel>
+  <channel site="tvplus.com.tr" site_id="87" lang="tr" xmltv_id="HaberturkTV.tr@SD">HABERTÜRK</channel>
+  <channel site="tvplus.com.tr" site_id="91" lang="tr" xmltv_id="HalkTV.tr@SD">HALK TV</channel>
+  <channel site="tvplus.com.tr" site_id="111" lang="tr" xmltv_id="KRT.tr@SD">KRT TV</channel>
+  <channel site="tvplus.com.tr" site_id="2359" lang="tr" xmltv_id="Kanal23.tr@SD">KANAL 23</channel>
+  <channel site="tvplus.com.tr" site_id="143" lang="tr" xmltv_id="Kanal26.tr@SD">KANAL 26</channel>
+  <channel site="tvplus.com.tr" site_id="146" lang="tr" xmltv_id="Kanal33.tr@SD">KANAL 33</channel>
+  <channel site="tvplus.com.tr" site_id="90" lang="tr" xmltv_id="Kanal7.tr@SD">KANAL 7</channel>
+  <channel site="tvplus.com.tr" site_id="88" lang="tr" xmltv_id="KanalD.tr@SD">KANAL D</channel>
+  <channel site="tvplus.com.tr" site_id="114" lang="tr" xmltv_id="KanalV.tr@SD">KANAL V</channel>
+  <channel site="tvplus.com.tr" site_id="138" lang="tr" xmltv_id="MeltemTV.tr@SD">MELTEM TV</channel>
+  <channel site="tvplus.com.tr" site_id="102" lang="tr" xmltv_id="MinikaCocuk.tr@SD">MİNİKA ÇOCUK</channel>
+  <channel site="tvplus.com.tr" site_id="7" lang="tr" xmltv_id="MinikaGo.tr@SD">MİNİKA GO</channel>
+  <channel site="tvplus.com.tr" site_id="93" lang="tr" xmltv_id="NOW.tr@SD">NOW</channel>
+  <channel site="tvplus.com.tr" site_id="81" lang="tr" xmltv_id="NTV.tr@SD">NTV</channel>
+  <channel site="tvplus.com.tr" site_id="41" lang="tr" xmltv_id="Number1Damar.tr@SD">NR1 DAMAR</channel>
+  <channel site="tvplus.com.tr" site_id="204" lang="tr" xmltv_id="Number1TV.tr@SD">NUMBER1 TV</channel>
+  <channel site="tvplus.com.tr" site_id="172" lang="tr" xmltv_id="PowerTV.tr@SD">POWER TV</channel>
+  <channel site="tvplus.com.tr" site_id="202" lang="tr" xmltv_id="PowerTurkTV.tr@SD">POWER TURK</channel>
+  <channel site="tvplus.com.tr" site_id="97" lang="tr" xmltv_id="SemerkandTV.tr@SD">SEMERKAND</channel>
+  <channel site="tvplus.com.tr" site_id="4294" lang="tr" xmltv_id="SozcuTV.tr@SD">SÖZCÜ TV</channel>
+  <channel site="tvplus.com.tr" site_id="4465" lang="tr" xmltv_id="SpacetoonTurkey.tr@SD">SPACETOON</channel>
+  <channel site="tvplus.com.tr" site_id="89" lang="tr" xmltv_id="StarTV.tr@SD">STAR TV</channel>
+  <channel site="tvplus.com.tr" site_id="34" lang="tr" xmltv_id="TGRTHaber.tr@SD">TGRT HABER</channel>
+  <channel site="tvplus.com.tr" site_id="144" lang="tr" xmltv_id="TRT1.tr@HD">TRT1</channel>
+  <channel site="tvplus.com.tr" site_id="83" lang="tr" xmltv_id="TRT2.tr@SD">TRT 2</channel>
+  <channel site="tvplus.com.tr" site_id="116" lang="tr" xmltv_id="TRT3.tr@SD">TRT 3</channel>
+  <channel site="tvplus.com.tr" site_id="76" lang="tr" xmltv_id="TRTArabi.tr@SD">TRT ARABI</channel>
+  <channel site="tvplus.com.tr" site_id="193" lang="tr" xmltv_id="TRTAvaz.tr@SD">TRT AVAZ</channel>
+  <channel site="tvplus.com.tr" site_id="21" lang="tr" xmltv_id="TRTBelgesel.tr@SD">TRT BELGESEL</channel>
+  <channel site="tvplus.com.tr" site_id="99" lang="tr" xmltv_id="TRTCocuk.tr@SD">TRT ÇOCUK</channel>
+  <channel site="tvplus.com.tr" site_id="4319" lang="tr" xmltv_id="TRTDiyanetCocuk.tr@SD">TRT DIYANET COCUK</channel>
+  <channel site="tvplus.com.tr" site_id="2300" lang="tr" xmltv_id="TRTEBA.tr@SD">TRT EBA</channel>
+  <channel site="tvplus.com.tr" site_id="30" lang="tr" xmltv_id="TRTHaber.tr@SD">TRT HABER</channel>
+  <channel site="tvplus.com.tr" site_id="10" lang="tr" xmltv_id="TRTKurdi.tr@SD">TRT KURDİ</channel>
+  <channel site="tvplus.com.tr" site_id="159" lang="tr" xmltv_id="TRTMuzik.tr@SD">TRT MÜZİK</channel>
+  <channel site="tvplus.com.tr" site_id="31" lang="tr" xmltv_id="TRTSpor.tr@SD">TRT SPOR</channel>
+  <channel site="tvplus.com.tr" site_id="205" lang="tr" xmltv_id="TRTSporYildiz.tr@SD">TRT SPOR YILDIZ</channel>
+  <channel site="tvplus.com.tr" site_id="156" lang="tr" xmltv_id="TRTTurk.tr@SD">TRT TÜRK</channel>
+  <channel site="tvplus.com.tr" site_id="38" lang="tr" xmltv_id="TRTWorld.tr@SD">TRT World</channel>
+  <channel site="tvplus.com.tr" site_id="2899" lang="tr" xmltv_id="TV4.tr@SD">TV 4</channel>
+  <channel site="turksatkablo.com.tr" site_id="53502" lang="tr" xmltv_id="TV41.tr@SD">TV41</channel>
+  <channel site="tvplus.com.tr" site_id="134" lang="tr" xmltv_id="TV8.tr@SD">TV8</channel>
+  <channel site="tvplus.com.tr" site_id="92" lang="tr" xmltv_id="TVNET.tr@SD">TVNET</channel>
+  <channel site="tvplus.com.tr" site_id="189" lang="tr" xmltv_id="Tele1.tr@SD">TELE1</channel>
+  <channel site="tvplus.com.tr" site_id="4481" lang="tr" xmltv_id="Tivi6.tr@SD">TİVİ6</channel>
+  <channel site="tvplus.com.tr" site_id="4335" lang="tr" xmltv_id="TurkHaberTV.tr@SD">TURKHABER</channel>
+  <channel site="tvplus.com.tr" site_id="145" lang="tr" xmltv_id="UlkeTV.tr@SD">ÜLKE TV</channel>
+  <channel site="tvplus.com.tr" site_id="2859" lang="tr" xmltv_id="VavTV.tr@SD">VAV TV</channel>
+</channels>
