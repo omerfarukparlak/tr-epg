@@ -1,0 +1,36 @@
+name: TR EPG
+on:
+  schedule:
+    - cron: '17 1,13 * * *'   # günde 2 kez (UTC)
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  grab:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: iptv-org/epg
+          path: epg
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rehberi indir
+        working-directory: epg
+        run: |
+          npm install
+          npm run grab --- --channels=../tr.channels.xml --output=../public/guide.xml --days=3 --maxConnections=5 --gzip
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: grab
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4
